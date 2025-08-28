@@ -52,6 +52,9 @@
                     {{ $t('Global Settings') }}
                 </Link>
             </li>
+            <li v-if="$page.props.auth.user.role.slug === 'admin'">
+                <Link href="#"><icon name="copy" />Duplicate Project</Link>
+            </li>
         </ul>
         <div v-if="enable_options['tasks']" class="flex items-center flex-col px-2 w-full border-t pt-3">
             <div class="flex w-full" v-for="element in menu_data.tasks">

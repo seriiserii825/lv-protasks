@@ -200,7 +200,7 @@ class ProjectsController extends Controller {
     public function noProject(){
         return Inertia::render('Projects/Na', [
             'title' => 'No Workspace',
-            'notice' => 'You did not assigned any workspace yet. Please contact with admin'
+            'notice' => 'You did not assigned any workspace yet. Please contact with administrator.'
         ]);
     }
 
