@@ -24,8 +24,8 @@ class SettingsController extends Controller {
         $this->middleware(RedirectIfNotAdmin::class.':global,smtp');
     }
 
-    const BASE_URL = 'https://gitlab.com';
-    const TOKEN = 'glpat-ziRSG7-kAY1zfw6yTgH4';
+    const BASE_URL = config('services.gitlab.base_url');
+    const TOKEN = config('services.gitlab.token');
     const PROJECT_ID = '52426748';
     const TOKEN_FULL = 'Bearer glpat-NNGd8mSrzsyi7xXAXm46';
 

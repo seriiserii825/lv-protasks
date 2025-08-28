@@ -23,7 +23,10 @@ return [
     'postmark' => [
         'token' => env('POSTMARK_TOKEN'),
     ],
-
+    'gitlab' => [
+        'token'    => env('GITLAB_TOKEN'),
+        'base_url' => env('GITLAB_BASE_URL', 'https://gitlab.com/api/v4'),
+    ],
     'ses' => [
         'key' => env('AWS_ACCESS_KEY_ID'),
         'secret' => env('AWS_SECRET_ACCESS_KEY'),
