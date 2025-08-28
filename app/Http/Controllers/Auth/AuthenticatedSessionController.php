@@ -35,7 +35,7 @@ class AuthenticatedSessionController extends Controller
     }
 
     public function register() {
-        $is_demo = (int)config('app.demo');
+        $is_demo = 0;
         $env = DotenvEditor::load();
         $siteKey = $env->keyExists('RE_CAPTCHA_KEY')?$env->getValue('RE_CAPTCHA_KEY'):'';
         return Inertia::render('Auth/Register', ['is_demo' => $is_demo, 'site_key' => $siteKey]);
@@ -130,7 +130,7 @@ class AuthenticatedSessionController extends Controller
         ]);
 
         $role = Role::where('slug', 'normal')->first();
-        $requestData['role_id'] = $role?->id ?? 2;
+        $requestData['role_id'] = $role?->id ?? 1;
 
         unset($requestData['confirm_password']);
 
