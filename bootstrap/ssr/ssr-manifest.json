@@ -1,0 +1,225 @@
+{
+  "\u0000plugin-vue:export-helper": [
+    "/build/assets/_plugin-vue_export-helper-1tPrXgE0.js"
+  ],
+  "lang/bd.json": [],
+  "lang/cn.json": [],
+  "lang/de.json": [],
+  "lang/en.json": [],
+  "lang/es.json": [],
+  "lang/it.json": [],
+  "lang/nl.json": [],
+  "lang/php_en.json": [],
+  "lang/pt.json": [],
+  "lang/ro.json": [],
+  "lang/sa.json": [],
+  "lang/se.json": [],
+  "lang/tr.json": [],
+  "lang/vi.json": [],
+  "node_modules/@vueup/vue-quill/dist/vue-quill.snow.css": [
+    "/build/assets/TaskDetails-fhnFE-h9.js",
+    "/build/assets/TaskDetails-XVJbOYiT.css",
+    "/build/assets/main-CCxIuNmE.css"
+  ],
+  "node_modules/laravel-vite-plugin/inertia-helpers/index.js": [],
+  "resources/js/Pages/Auth/ForgotPassword.vue": [
+    "/build/assets/ForgotPassword-DTn0K4E2.js"
+  ],
+  "resources/js/Pages/Auth/ForgotPasswordInput.vue": [
+    "/build/assets/ForgotPasswordInput-LyM_z8aC.js"
+  ],
+  "resources/js/Pages/Auth/Login.vue": [
+    "/build/assets/Login-BCvPgF0N.js"
+  ],
+  "resources/js/Pages/Auth/Register.vue": [
+    "/build/assets/Register-15oan7df.js"
+  ],
+  "resources/js/Pages/Dashboard/Index.vue": [
+    "/build/assets/Index-CF7HbR4j.js"
+  ],
+  "resources/js/Pages/EmailTemplates/Edit.vue": [
+    "/build/assets/Edit-B4HybH0d.js"
+  ],
+  "resources/js/Pages/EmailTemplates/Index.vue": [
+    "/build/assets/Index-BIRA3OjF.js"
+  ],
+  "resources/js/Pages/Error.vue": [
+    "/build/assets/Error-TMrBdlSY.js"
+  ],
+  "resources/js/Pages/Labels/Create.vue": [
+    "/build/assets/Create-DhJWqYYz.js"
+  ],
+  "resources/js/Pages/Labels/Edit.vue": [
+    "/build/assets/Edit-ClA6k5Tx.js"
+  ],
+  "resources/js/Pages/Labels/Index.vue": [
+    "/build/assets/Index-mzyJIklJ.js"
+  ],
+  "resources/js/Pages/Languages/Create.vue": [
+    "/build/assets/Create-CiC-ayan.js"
+  ],
+  "resources/js/Pages/Languages/Edit.vue": [
+    "/build/assets/Edit-DjIY8UpJ.js"
+  ],
+  "resources/js/Pages/Languages/Index.vue": [
+    "/build/assets/Index-DZYqR9Uk.js"
+  ],
+  "resources/js/Pages/Projects/Calendar.vue": [
+    "/build/assets/Calendar-DWAE4Jww.js",
+    "/build/assets/main-CCxIuNmE.css"
+  ],
+  "resources/js/Pages/Projects/Dashboard.vue": [
+    "/build/assets/Dashboard-H2_1dCYt.js"
+  ],
+  "resources/js/Pages/Projects/Index.vue": [
+    "/build/assets/Index-6Z9CrZZ-.js",
+    "/build/assets/main-CCxIuNmE.css"
+  ],
+  "resources/js/Pages/Projects/Na.vue": [
+    "/build/assets/Na-BB8qSBCY.js"
+  ],
+  "resources/js/Pages/Projects/Table.vue": [
+    "/build/assets/Table-XrjoMFyl.js",
+    "/build/assets/main-CCxIuNmE.css"
+  ],
+  "resources/js/Pages/Projects/Timer.vue": [
+    "/build/assets/Timer-IGociQWt.js"
+  ],
+  "resources/js/Pages/Projects/View.vue": [
+    "/build/assets/View-BIGG9OIY.js",
+    "/build/assets/main-CCxIuNmE.css"
+  ],
+  "resources/js/Pages/Roles/Create.vue": [
+    "/build/assets/Create-090Uko5P.js"
+  ],
+  "resources/js/Pages/Roles/Edit.vue": [
+    "/build/assets/Edit-BBZxyOZo.js"
+  ],
+  "resources/js/Pages/Roles/Index.vue": [
+    "/build/assets/Index-BtQatBhE.js"
+  ],
+  "resources/js/Pages/Settings/Index.vue": [
+    "/build/assets/Index-Cce0Sfx9.js"
+  ],
+  "resources/js/Pages/Settings/PreMadeList.vue": [
+    "/build/assets/PreMadeList-DEqwM8YY.js"
+  ],
+  "resources/js/Pages/Settings/Smtp.vue": [
+    "/build/assets/Smtp-D2h2srTM.js"
+  ],
+  "resources/js/Pages/Settings/Update.vue": [
+    "/build/assets/Update-C65J25lS.js"
+  ],
+  "resources/js/Pages/Users/Create.vue": [
+    "/build/assets/Create-DU0epj8P.js"
+  ],
+  "resources/js/Pages/Users/Edit.vue": [
+    "/build/assets/Edit-CNVz9Aky.js"
+  ],
+  "resources/js/Pages/Users/EditProfile.vue": [
+    "/build/assets/EditProfile-D_4RENDF.js"
+  ],
+  "resources/js/Pages/Users/Index.vue": [
+    "/build/assets/Index-Bzx8x5xa.js"
+  ],
+  "resources/js/Pages/WorkspaceTypes/Create.vue": [
+    "/build/assets/Create-DED9ee6o.js"
+  ],
+  "resources/js/Pages/WorkspaceTypes/Edit.vue": [
+    "/build/assets/Edit-D2lMHQGH.js"
+  ],
+  "resources/js/Pages/WorkspaceTypes/Index.vue": [
+    "/build/assets/Index-CsgC8Zuu.js"
+  ],
+  "resources/js/Pages/Workspaces/Members.vue": [
+    "/build/assets/Members-mBeIm0_i.js"
+  ],
+  "resources/js/Pages/Workspaces/Table.vue": [
+    "/build/assets/Table-ImogpO_x.js",
+    "/build/assets/main-CCxIuNmE.css"
+  ],
+  "resources/js/Pages/Workspaces/View.vue": [
+    "/build/assets/View-DNd8D3JL.js"
+  ],
+  "resources/js/Shared/BoardFilter.vue": [
+    "/build/assets/BoardViewMenu-DOtPt6tj.js"
+  ],
+  "resources/js/Shared/BoardViewMenu.vue": [
+    "/build/assets/BoardViewMenu-DOtPt6tj.js"
+  ],
+  "resources/js/Shared/DeleteConfirmation.vue": [
+    "/build/assets/DeleteConfirmation-BASk7jpF.js"
+  ],
+  "resources/js/Shared/Dropdown.vue": [
+    "/build/assets/Layout-BXIB_9XQ.js"
+  ],
+  "resources/js/Shared/FileInput.vue": [
+    "/build/assets/FileInput-PDHMJZ8j.js"
+  ],
+  "resources/js/Shared/FlashMessages.vue": [
+    "/build/assets/FlashMessages-DizfipYZ.js"
+  ],
+  "resources/js/Shared/Icon.vue": [
+    "/build/assets/Layout-BXIB_9XQ.js"
+  ],
+  "resources/js/Shared/Layout.vue": [
+    "/build/assets/Layout-BXIB_9XQ.js"
+  ],
+  "resources/js/Shared/Loader.vue": [
+    "/build/assets/TaskDetails-fhnFE-h9.js",
+    "/build/assets/TaskDetails-XVJbOYiT.css",
+    "/build/assets/main-CCxIuNmE.css"
+  ],
+  "resources/js/Shared/LoadingButton.vue": [
+    "/build/assets/LoadingButton-CYW6UWDJ.js"
+  ],
+  "resources/js/Shared/Logo.vue": [
+    "/build/assets/FlashMessages-DizfipYZ.js"
+  ],
+  "resources/js/Shared/MainMenu.vue": [
+    "/build/assets/Layout-BXIB_9XQ.js"
+  ],
+  "resources/js/Shared/Modals/CreateProject.vue": [
+    "/build/assets/Layout-BXIB_9XQ.js"
+  ],
+  "resources/js/Shared/Modals/CreateWorkspace.vue": [
+    "/build/assets/Layout-BXIB_9XQ.js"
+  ],
+  "resources/js/Shared/Modals/InviteWorkspaceMember.vue": [
+    "/build/assets/Layout-BXIB_9XQ.js"
+  ],
+  "resources/js/Shared/Modals/TaskDetails.vue": [
+    "/build/assets/TaskDetails-fhnFE-h9.js",
+    "/build/assets/TaskDetails-XVJbOYiT.css",
+    "/build/assets/main-CCxIuNmE.css"
+  ],
+  "resources/js/Shared/Pagination.vue": [
+    "/build/assets/Pagination-DBkwUgAS.js"
+  ],
+  "resources/js/Shared/RightMenu.vue": [
+    "/build/assets/RightMenu-CRJlntsV.js"
+  ],
+  "resources/js/Shared/SearchInput.vue": [
+    "/build/assets/SearchInput-BTc2H9WB.js"
+  ],
+  "resources/js/Shared/SelectInput.vue": [
+    "/build/assets/Layout-BXIB_9XQ.js"
+  ],
+  "resources/js/Shared/TextInput.vue": [
+    "/build/assets/LoadingButton-CYW6UWDJ.js"
+  ],
+  "resources/js/Shared/TextareaInput.vue": [
+    "/build/assets/Index-Cce0Sfx9.js"
+  ],
+  "resources/js/Shared/TopProjectMenu.vue": [
+    "/build/assets/Layout-BXIB_9XQ.js"
+  ],
+  "resources/js/Shared/TopWorkspaceMenu.vue": [
+    "/build/assets/Layout-BXIB_9XQ.js"
+  ],
+  "resources/js/Shared/WorkspaceMenu.vue": [
+    "/build/assets/Layout-BXIB_9XQ.js"
+  ],
+  "resources/js/ssr.js": [],
+  "vendor/tightenco/ziggy/dist/index.js": []
+}
